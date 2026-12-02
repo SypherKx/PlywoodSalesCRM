@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --canvas: #f2f4f7;
+  --surface: #ffffff;
+  --hairline: #e3e6ea;
+  --ink: #111315;
+  --body: #495057;
+  --muted: #868e96;
+  --primary: #30a83c;
+  --primary-hover: #278f32;
+  --green-strong: #1e7e28;
+  --discount-surface: #e6f6e8;
+  --hot: #e03131;
+  --cold: #1971c2;
+  --warm: #f08c00;
+  --premium: #7048e8;
+  --warning-surface: #fff9db;
+  --warning-text: #8c5a00;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: "Mulish", "Nunito Sans", "Inter", system-ui, -apple-system, sans-serif;
+  font-weight: 500;
+}
+
+h1, h2, h3, h4, strong, th {
+  font-weight: 700;
+}
+
+input, select, textarea {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.crm-card {
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  transition: box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.crm-card:hover {
+  box-shadow: 0 4px 12px rgba(11, 22, 44, 0.09);
+}
+
+.btn-primary-pill {
+  background-color: var(--primary);
+  color: #ffffff;
+  border-radius: 540px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: background-color 150ms ease;
+}
+
+.btn-primary-pill:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-outline-green-pill {
+  background-color: var(--surface);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  border-radius: 540px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.btn-outline-neutral-pill {
+  background-color: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--hairline);
+  border-radius: 540px;
+  font-weight: 700;
+  font-size: 14px;
 }
